@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ambivert — oficjalna strona</title>
+  <meta name="description" content="Ambivert — krótki opis tego, czym się zajmujesz. Zmień ten tekst w sekcji <head>." />
+  <meta property="og:title" content="Ambivert" />
+  <meta property="og:description" content="Ambivert — wizytówka online." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ambivert.pl/" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #12161b;
+      --text: #e8edf2;
+      --muted: #a5b3c2;
+      --accent: #4da3ff;
+      --accent-2: #72e0b8;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(77,163,255,0.2), transparent 60%),
+                  radial-gradient(800px 400px at 10% 110%, rgba(114,224,184,0.18), transparent 60%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid; place-items: center;
+      color: #071018;
+      font-weight: 800;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 16px;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--text); }
+
+    .hero {
+      background: color-mix(in srgb, var(--card), transparent 20%);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+    }
+    .kicker { color: var(--accent); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; }
+    h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; margin: 8px 0 12px; }
+    .lead { font-size: clamp(16px, 2.2vw, 20px); color: var(--muted); }
+    .cta {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #071018; border: 0; padding: 14px 18px; border-radius: 12px;
+      font-weight: 700; text-decoration: none; margin-top: 18px;
+      box-shadow: 0 8px 20px rgba(77,163,255,0.25);
+    }
+    .cta:hover { transform: translateY(-1px); }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0 8px; }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .contact {
+      margin-top: 32px;
+      display: grid; grid-template-columns: 1fr; gap: 10px;
+    }
+    .contact a { color: var(--text); text-decoration: none; }
+    .contact a:hover { color: var(--accent); }
+
+    footer { color: var(--muted); font-size: .9rem; padding: 28px 0; }
+    .sep { opacity: .25; margin: 0 8px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Ambivert",
+    "url": "https://ambivert.pl/",
+    "logo": "https://ambivert.pl/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/TwojProfil",
+      "https://www.linkedin.com/in/TwojProfil"
+    ],
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "email": "kontakt@ambivert.pl",
+      "telephone": "+48 600 000 000",
+      "areaServed": "PL"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">A</div>
+        <div>
+          <strong>Ambivert</strong><br>
+          <span style="color: var(--muted); font-size: .95rem;">Jedno zdanie o tym, czym się zajmujesz</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#oferta">Oferta</a>
+        <a href="#o-nas">O nas</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="kicker">Witaj!</div>
+        <h1>Pomagam <em>Twojej grupie docelowej</em> osiągnąć <em>konkretny efekt</em>.</h1>
+        <p class="lead">W 2–3 zdaniach opisz, czym się zajmujesz (usługi/produkty), dla kogo pracujesz i jaką wartość dostarczasz. Krótko i konkretnie.</p>
+        <a class="cta" href="#kontakt" aria-label="Skontaktuj się">Skontaktuj się →</a>
+
+        <div class="cards" id="oferta" aria-label="Trzy najważniejsze atuty">
+          <article class="card">
+            <h3>Usługa / atut #1</h3>
+            <p>1–2 zdania opisu. Co konkretnie robisz i jaki jest rezultat dla klienta.</p>
+          </article>
+          <article class="card">
+            <h3>Usługa / atut #2</h3>
+            <p>Wyróżnik, np. szybkość, jakość, doświadczenie, certyfikaty.</p>
+          </article>
+          <article class="card">
+            <h3>Usługa / atut #3</h3>
+            <p>Dowód społeczny: lata na rynku, liczba klientów, branże.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="o-nas" style="margin-top: 34px;">
+        <h2>O nas</h2>
+        <p style="color: var(--muted); max-width: 70ch;">Krótki akapit o firmie/marke Ambivert. Możesz dodać 1–2 zdania o misji, sposobie pracy i tym, co Cię wyróżnia. Jeśli działasz lokalnie, dodaj informację o obszarze obsługi.</p>
+      </section>
+
+      <section id="kontakt" class="contact" aria-label="Dane kontaktowe">
+        <h2>Kontakt</h2>
+        <div class="card">
+          <p><strong>E-mail:</strong> <a href="mailto:kontakt@ambivert.pl">kontakt@ambivert.pl</a></p>
+          <p><strong>Telefon:</strong> <a href="tel:+48600000000">+48 600 000 000</a></p>
+          <p><strong>Adres:</strong> Tu wpisz adres / miasto (opcjonalnie)</p>
+          <p>
+            <a href="https://www.linkedin.com/in/TwojProfil" rel="me">LinkedIn</a>
+            <span class="sep">•</span>
+            <a href="https://www.facebook.com/TwojProfil" rel="me">Facebook</a>
+            <span class="sep">•</span>
+            <a href="https://maps.google.com/?q=Ambivert" rel="external">Mapa</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Ambivert. Wszelkie prawa zastrzeżone.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
